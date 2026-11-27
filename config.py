@@ -1,0 +1,6 @@
+APP_NAME = 'OS Resource Management Simulator'
+VERSION = '1.0'
+OUTPUT_DIR = 'output'
+LOG_FILE = 'output/activity.log'
+RESULTS_FILE = 'output/results.csv'
+CHART_FILE = 'output/performance_chart.png'

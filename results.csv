@@ -1,0 +1,9 @@
+algorithm,metric,value
+FCFS,avg_waiting,5.75
+FCFS,avg_turnaround,11.25
+SJF,avg_waiting,5.25
+SJF,avg_turnaround,10.75
+Priority,avg_waiting,5.25
+Priority,avg_turnaround,10.75
+Round Robin,avg_waiting,9.75
+Round Robin,avg_turnaround,15.25
